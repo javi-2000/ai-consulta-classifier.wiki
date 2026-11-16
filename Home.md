@@ -1,0 +1,1 @@
+AI-powered customer query classification system built with FastAPI and Laravel. Uses OpenAI LLMs to classify messages into business categories with a Laravel web interface and persistent history.
